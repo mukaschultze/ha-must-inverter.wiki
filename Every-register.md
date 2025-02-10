@@ -1,4 +1,4 @@
-## Scroll to the left to see models that have the register
+## Scroll to the right to see models that have the register
 
 addr | name | coeff | signed | displayName | displayFormat | Pc1800M | Cdy10414M | Ph1800M | Pv3500ProM | Serial1800ChargerW | Ep180010414M | Ph1000M | Ph5000M | Ep2000ProM | Ep3300M | Ep3300TlvM | Pv2000PkM
 --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
