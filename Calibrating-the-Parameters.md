@@ -5,7 +5,7 @@
 
 It's possible to calibrate some voltage and current parameters reported by the inverter using modbus, this might be useful if the values reported by your inverter do not match the values measured in real life.
 
-Changing the calibration coefficients will affect on the device's operation, so it's important to be careful and to understand what you're doing. For example, if you miscalibrate a voltage parameter, it might output a higher voltage than what it is configured to, which could lead to damage to your batteries or other equipment. Use this feature at your own risk.
+Changing the calibration coefficients will affect the device's operation, so it's important to be careful and to understand what you're doing. For example, if you miscalibrate a voltage parameter, it might output a higher voltage than what it is configured to, which could lead to damage to your batteries or other equipment. Use this feature at your own risk.
 
 ### Calculating the coefficient
 
